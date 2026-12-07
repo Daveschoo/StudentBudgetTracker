@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BudgetTracker/BudgetTracker.vcxproj" Id="a8527bb6-7d97-4463-855f-567d4de08753" />
+</Solution>
